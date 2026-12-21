@@ -1,0 +1,283 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Create `Healths/HealthResponseWriter.cs` with `WriteAsync(HttpContext, HealthReport)`": [
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861525077
+      },
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861537554
+      },
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861588330
+      }
+    ],
+    "1.2 Remove the local `WriteResponse` function from `Program.cs`": [
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861526639
+      },
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861595088
+      },
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861630579
+      }
+    ],
+    "2.1 Inject `IServiceProvider` and `ILogger<MongoHealthCheck>`, and resolve `ICredentialRepo` from a created scope inside the try block": [
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861526813
+      },
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861539757
+      },
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861588964
+      }
+    ],
+    "3.1 Register a `self` check tagged `live` and the `mongo` check tagged `ready`": [
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861526983
+      },
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861596843
+      },
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861631091
+      }
+    ],
+    "3.2 Map `/healthz/live`, `/healthz/ready`, and `/healthz` with tag predicates, `HealthResponseWriter.WriteAsync`, and `AllowAnonymous()`": [
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861527168
+      },
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861636335
+      },
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861660544
+      }
+    ],
+    "4. Checkpoint": [
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861527327
+      },
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861664014
+      },
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861681334
+      }
+    ],
+    "5.1 Write unit tests for `HealthResponseWriter`": [
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861527480
+      },
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861687315
+      },
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861766286
+      }
+    ],
+    "5.2 Write unit tests for `MongoHealthCheck`": [
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861527648
+      },
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861689210
+      },
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861766562
+      }
+    ],
+    "5.3 Write integration tests for `/healthz/live`": [
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861527777
+      },
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861691630
+      },
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861767308
+      }
+    ],
+    "5.4 Write integration tests for `/healthz/ready` and `/healthz`": [
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861527897
+      },
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861694028
+      },
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861767873
+      }
+    ],
+    "5.5 Write an integration test that a non-health route still requires sign-in": [
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861528012
+      },
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861695695
+      },
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861768427
+      }
+    ],
+    "6.1 Add a \"Health checks\" section to `README.md`": [
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861528111
+      },
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861774336
+      },
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861820716
+      }
+    ],
+    "6.2 Update the `/healthz` convention line in `AGENTS.md` to mention the new routes": [
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861528216
+      },
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861775829
+      },
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861821013
+      }
+    ],
+    "7. Final checkpoint": [
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861528342
+      },
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861827030
+      },
+      {
+        "executionId": "1fcd15ec-822d-4da3-8b3b-24c97d669a38",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861899113
+      },
+      {
+        "executionId": "1fcd15ec-822d-4da3-8b3b-24c97d669a38",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861932678
+      }
+    ],
+    "2. Update `MongoHealthCheck`": [
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861589069
+      }
+    ],
+    "1. Add the health response writer": [
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861630760
+      }
+    ],
+    "3. Wire the endpoints in `Program.cs`": [
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861660707
+      }
+    ],
+    "5. Add automated tests in `SimplePasswordManagerService.Integration.Tests`": [
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861768526
+      }
+    ],
+    "6. Document the endpoints": [
+      {
+        "executionId": "cd1169fe-3b18-40f3-b001-571498b455f6",
+        "chatSessionId": "sess_d44733ce-15a1-4d50-9100-d2c60090b146",
+        "timestamp": 1797861821129
+      }
+    ]
+  }
+}

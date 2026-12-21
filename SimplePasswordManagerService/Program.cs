@@ -1,4 +1,5 @@
 using Microsoft.AspNetCore.Authentication.OpenIdConnect;
+using Microsoft.AspNetCore.Diagnostics.HealthChecks;
 using Microsoft.AspNetCore.HttpOverrides;
 using Microsoft.Extensions.Diagnostics.HealthChecks;
 using Microsoft.Identity.Web;
@@ -7,8 +8,6 @@ using MongoDB.Driver;
 using SimplePasswordManagerService.Business.Models;
 using SimplePasswordManagerService.Business.Repositories;
 using SimplePasswordManagerService.Healths;
-using System.Text;
-using System.Text.Json;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -26,7 +25,9 @@ if (!string.IsNullOrWhiteSpace(mongoConnectionString))
 }
 builder.Services.AddScoped<ICredentialRepo, CredentialRepo>();
 
-builder.Services.AddHealthChecks().AddCheck<MongoHealthCheck>("mongo");
+builder.Services.AddHealthChecks()
+  .AddCheck("self", () => HealthCheckResult.Healthy(), tags: new[] { "live" })
+  .AddCheck<MongoHealthCheck>("mongo", tags: new[] { "ready" });
 
 // Add services to the container.
 builder.Services.AddAuthentication(OpenIdConnectDefaults.AuthenticationScheme)
@@ -73,56 +74,21 @@ app.UseAuthentication();
 
 app.UseAuthorization();
 
-app.MapHealthChecks("/healthz", new Microsoft.AspNetCore.Diagnostics.HealthChecks.HealthCheckOptions {
-  ResponseWriter = WriteResponse
-});
+var readyOptions = new HealthCheckOptions {
+  Predicate = r => r.Tags.Contains("ready"),
+  ResponseWriter = HealthResponseWriter.WriteAsync
+};
+app.MapHealthChecks("/healthz/live", new HealthCheckOptions {
+  Predicate = r => r.Tags.Contains("live"),
+  ResponseWriter = HealthResponseWriter.WriteAsync
+}).AllowAnonymous();
+app.MapHealthChecks("/healthz/ready", readyOptions).AllowAnonymous();
+app.MapHealthChecks("/healthz", readyOptions).AllowAnonymous();
 app.MapControllers();
 app.MapBlazorHub();
 app.MapFallbackToPage("/_Host");
 
 
 app.Run();
-
-static Task WriteResponse(HttpContext context, HealthReport healthReport)
-{
-    context.Response.ContentType = "application/json; charset=utf-8";
-
-    var options = new JsonWriterOptions { Indented = true };
-
-    using var memoryStream = new MemoryStream();
-    using (var jsonWriter = new Utf8JsonWriter(memoryStream, options))
-    {
-        jsonWriter.WriteStartObject();
-        jsonWriter.WriteString("status", healthReport.Status.ToString());
-        jsonWriter.WriteStartObject("results");
-
-        foreach (var healthReportEntry in healthReport.Entries)
-        {
-            jsonWriter.WriteStartObject(healthReportEntry.Key);
-            jsonWriter.WriteString("status",
-                healthReportEntry.Value.Status.ToString());
-            jsonWriter.WriteString("description",
-                healthReportEntry.Value.Description);
-            jsonWriter.WriteStartObject("data");
-
-            foreach (var item in healthReportEntry.Value.Data)
-            {
-                jsonWriter.WritePropertyName(item.Key);
-
-                JsonSerializer.Serialize(jsonWriter, item.Value,
-                    item.Value?.GetType() ?? typeof(object));
-            }
-
-            jsonWriter.WriteEndObject();
-            jsonWriter.WriteEndObject();
-        }
-
-        jsonWriter.WriteEndObject();
-        jsonWriter.WriteEndObject();
-    }
-
-    return context.Response.WriteAsync(
-        Encoding.UTF8.GetString(memoryStream.ToArray()));
-}
 
 public partial class Program { }
