@@ -10,7 +10,7 @@ env:
   IMAGE_NAME: spms
 jobs:
   build:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     services:
       mongodb:
         image: mongo:8
@@ -21,7 +21,11 @@ jobs:
       - uses: actions/setup-dotnet@v6
         with:
           dotnet-version: '10.0.x'
-          dotnet-quality: 'preview'
+      - name: Check markdown links (relative, offline)
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --offline --no-progress README.md 'docs/**/*.md'
+          fail: true
       - name: Install Dependencies
         run: dotnet restore
       - name: Build
@@ -53,7 +57,7 @@ jobs:
         run: dotnet publish SimplePasswordManagerService --os linux --arch x64 /t:PublishContainer -c Release
   docker-push-api:
      needs: build
-     runs-on: ubuntu-24.04
+     runs-on: ubuntu-26.04
      if: github.event_name == 'push'
      steps:
        - uses: actions/checkout@v7

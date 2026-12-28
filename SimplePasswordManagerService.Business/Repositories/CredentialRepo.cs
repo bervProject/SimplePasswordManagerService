@@ -2,8 +2,9 @@ using Microsoft.Extensions.Logging;
 using MongoDB.Bson;
 using MongoDB.Driver;
 using SimplePasswordManagerService.Business.Models;
+using SimplePasswordManagerService.Business.Monitoring;
 using SimplePasswordManagerService.Business.Utils;
-using Microsoft.Extensions.Options;
+using SimplePasswordManagerService.Business.Secrets;
 
 namespace SimplePasswordManagerService.Business.Repositories;
 
@@ -12,13 +13,16 @@ public class CredentialRepo : ICredentialRepo
   private readonly IMongoCollection<Credentials> _collection;
   private readonly IMongoDatabase _database;
   private readonly ILogger<CredentialRepo> _logger;
-  private readonly EncryptSettings _settings;
-  public CredentialRepo(IMongoClient client, ILogger<CredentialRepo> logger, IOptions<EncryptSettings> options)
+  private readonly Lazy<string> _secretKey;
+  public CredentialRepo(IMongoClient client, ILogger<CredentialRepo> logger, ISecretKeyProvider keyProvider)
   {
     _logger = logger;
     _database = client.GetDatabase("spms");
     _collection = _database.GetCollection<Credentials>("credentials");
-    _settings = options.Value;
+    // The provider caches the key, so the blocking wait happens at most once (normally at startup).
+    _secretKey = new Lazy<string>(
+      () => keyProvider.GetKeyAsync().GetAwaiter().GetResult(),
+      LazyThreadSafetyMode.PublicationOnly);
   }
 
   /// <inheritdoc />
@@ -37,10 +41,9 @@ public class CredentialRepo : ICredentialRepo
   public Credentials CreateCredentials(CredentialsRequest request, string userId)
   {
     // TODO: using secret managers
-    var encryptedEmail = CryptoManager.Encrypt(request.Email, _settings.SecretKey);
-    _logger.LogInformation($"Result: {encryptedEmail}");
+    var encryptedEmail = CryptoManager.Encrypt(request.Email, _secretKey.Value);
     // TODO: using secret managers
-    var encryptedPassword = CryptoManager.Encrypt(request.Password, _settings.SecretKey);
+    var encryptedPassword = CryptoManager.Encrypt(request.Password, _secretKey.Value);
     var newCred = new Credentials()
     {
       Id = Guid.NewGuid(),
@@ -54,6 +57,7 @@ public class CredentialRepo : ICredentialRepo
       UpdatedDateTime = DateTime.Now,
     };
     _collection.InsertOne(newCred);
+    SpmsMetrics.CredentialsCreated.Add(1);
     return newCred;
   }
 
@@ -68,12 +72,17 @@ public class CredentialRepo : ICredentialRepo
     {
       result.AddRange(cursor.Current);
     }
+    SpmsMetrics.CredentialsRead.Add(1);
     return result;
   }
 
   public void DeleteCredentials(string userId, Guid id)
   {
-    _collection.DeleteOne(x => x.Id == id && x.CreatedBy == userId);
+    var deleted = _collection.DeleteOne(x => x.Id == id && x.CreatedBy == userId);
+    if (deleted.DeletedCount > 0)
+    {
+      SpmsMetrics.CredentialsDeleted.Add(1);
+    }
   }
 
   public Credentials? GetCredentialsById(Guid id, string userId, bool decrypt = false)
@@ -88,11 +97,15 @@ public class CredentialRepo : ICredentialRepo
       data.AddRange(result.Current);
     }
     var resultData = data.FirstOrDefault();
+    if (resultData != null)
+    {
+      SpmsMetrics.CredentialsRead.Add(1);
+    }
     if (resultData != null && decrypt)
     {
       // TODO: using secret managers
-      resultData.Email = CryptoManager.Decrypt(resultData.Email, _settings.SecretKey);
-      resultData.Password = CryptoManager.Decrypt(resultData.Password, _settings.SecretKey);
+      resultData.Email = CryptoManager.Decrypt(resultData.Email, _secretKey.Value);
+      resultData.Password = CryptoManager.Decrypt(resultData.Password, _secretKey.Value);
     }
     return resultData;
   }

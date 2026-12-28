@@ -1,0 +1,613 @@
+{
+  "pbtResults": {
+    "1.4 Write property test for unknown provider names": {
+      "status": "passed",
+      "lastRunTimestamp": 1798441914503
+    },
+    "1.6 Write property test for the Configuration provider": {
+      "status": "passed",
+      "lastRunTimestamp": 1798442164481
+    },
+    "1.5 Write property test for blank required options": {
+      "status": "passed",
+      "lastRunTimestamp": 1798442194649
+    },
+    "1.7 Write property test for single external call": {
+      "status": "passed",
+      "lastRunTimestamp": 1798442216706
+    },
+    "2.5 Write property test for blank keys across providers": {
+      "status": "passed",
+      "lastRunTimestamp": 1798442300227
+    },
+    "5.4 Write property test for telemetry privacy": {
+      "status": "passed",
+      "lastRunTimestamp": 1798443235865
+    },
+    "5.3 Write property test for counters": {
+      "status": "passed",
+      "lastRunTimestamp": 1798443251975
+    }
+  },
+  "executionHistory": {
+    "1.1 Create the provider types in `Business/Secrets/`": [
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441715271
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441728298
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441800896
+      }
+    ],
+    "1.2 Implement `SecretProviderOptionsValidator`": [
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441716294
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441808779
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441854696
+      }
+    ],
+    "1.3 Implement a caching base class and `ConfigurationSecretKeyProvider`": [
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441716446
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441810617
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441855386
+      }
+    ],
+    "1.4 Write property test for unknown provider names": [
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441716683
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441875788
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798442076379
+      }
+    ],
+    "1.5 Write property test for blank required options": [
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441716782
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798442088021
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798442228714
+      }
+    ],
+    "1.6 Write property test for the Configuration provider": [
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441716874
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798442089824
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798442229193
+      }
+    ],
+    "1.7 Write property test for single external call": [
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441716963
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798442091949
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798442229689
+      }
+    ],
+    "2.1 Implement `AzureKeyVaultSecretKeyProvider`": [
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441717095
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441865514
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798442073762
+      }
+    ],
+    "2.2 Implement `AwsSecretsManagerSecretKeyProvider`": [
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441717183
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441867970
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798442074493
+      }
+    ],
+    "2.3 Implement `HashiCorpVaultSecretKeyProvider`": [
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441717275
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441870615
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798442075028
+      }
+    ],
+    "2.4 Write unit tests for the three providers with mocked clients": [
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441717355
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798442236955
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798442764542
+      }
+    ],
+    "2.5 Write property test for blank keys across providers": [
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441717446
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798442239335
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798442533381
+      }
+    ],
+    "2.6 Write property test for redaction": [
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441717590
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798442241882
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798442534595
+      }
+    ],
+    "3. Checkpoint: provider code": [
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441717663
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798442772007
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798442826701
+      }
+    ],
+    "4.1 Add `AddSecretKeyProvider` extension": [
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441717739
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798442244729
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798442533937
+      }
+    ],
+    "4.2 Update `CredentialRepo` to use `ISecretKeyProvider`": [
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441717835
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798442775156
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798442827367
+      }
+    ],
+    "4.3 Update `Program.cs`": [
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441717934
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798442777412
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798442827759
+      }
+    ],
+    "4.4 Write property test for the round trip": [
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441718032
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798442834519
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798443132461
+      }
+    ],
+    "4.5 Write startup tests with `WebApplicationFactory<Program>`": [
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441718140
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798442837246
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798443133327
+      }
+    ],
+    "5.1 Add `AddSpmsTelemetry` and `SpmsMetrics`": [
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441718232
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441874238
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798442075876
+      }
+    ],
+    "5.2 Record business metrics": [
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441718306
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798442840178
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798443133655
+      }
+    ],
+    "5.3 Write property test for counters": [
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441718396
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798443151609
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798443421158
+      }
+    ],
+    "5.4 Write property test for telemetry privacy": [
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441718514
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798443154612
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798443421476
+      }
+    ],
+    "5.5 Write telemetry example and integration tests": [
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441718628
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798443157650
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798443422376
+      }
+    ],
+    "6. Checkpoint: code complete": [
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441718734
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798443430759
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798444020547
+      }
+    ],
+    "7.1 Write `docs/configuration.md`": [
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441718824
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798444032420
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798444107806
+      }
+    ],
+    "7.2 Write `docs/secret-providers.md`": [
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441718923
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798444034874
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798444108821
+      }
+    ],
+    "7.3 Write `docs/monitoring.md`": [
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441719015
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798444037249
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798444109490
+      }
+    ],
+    "7.4 Write `docs/architecture.md` and `docs/deployment.md`": [
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441719114
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798444039143
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798444110196
+      }
+    ],
+    "7.5 Update `README.md`": [
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441719188
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798444117647
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798444172731
+      }
+    ],
+    "7.6 Add documentation checks": [
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441719288
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798444119939
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798444173557
+      }
+    ],
+    "8. Final checkpoint": [
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798441719378
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798444184092
+      },
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798444806957
+      }
+    ],
+    "1. Build the secret provider foundation": [
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798442229772
+      }
+    ],
+    "2. Implement the external providers": [
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798442764716
+      }
+    ],
+    "4. Wire providers into the application": [
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798443133477
+      }
+    ],
+    "5. Add monitoring": [
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798443422494
+      }
+    ],
+    "7. Write documentation": [
+      {
+        "executionId": "3c8a300a-4933-4462-973c-4c1336aac357",
+        "chatSessionId": "sess_4816ceb6-2b2f-47ba-90a7-df39e7e1a5cd",
+        "timestamp": 1798444173646
+      }
+    ]
+  }
+}
