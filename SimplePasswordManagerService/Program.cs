@@ -5,18 +5,25 @@ using Microsoft.Extensions.Diagnostics.HealthChecks;
 using Microsoft.Identity.Web;
 using Microsoft.Identity.Web.UI;
 using MongoDB.Driver;
+using SimplePasswordManagerService.Monitoring;
+using SimplePasswordManagerService.Business.Monitoring;
 using SimplePasswordManagerService.Business.Models;
 using SimplePasswordManagerService.Business.Repositories;
+using SimplePasswordManagerService.Business.Secrets;
+using Microsoft.Extensions.Options;
 using SimplePasswordManagerService.Healths;
 
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 // Add mongo
+builder.Services.AddSpmsTelemetry(builder.Configuration);
+
 var mongoConnectionString = builder.Configuration.GetConnectionString("mongo");
 
 // Add secret settings
 builder.Services.Configure<EncryptSettings>(builder.Configuration.GetSection("EncryptSettings"));
+builder.Services.AddSecretKeyProvider(builder.Configuration);
 
 if (!string.IsNullOrWhiteSpace(mongoConnectionString))
 {
@@ -51,6 +58,22 @@ builder.Services.Configure<ForwardedHeadersOptions>(options =>
 });
 
 var app = builder.Build();
+
+// Resolve the encryption key at startup. A failure stops startup, with no fallback to another provider.
+// Only the provider name is recorded. Never log or tag the key or any provider secret.
+var secretProviderName = app.Configuration[$"{SecretProviderOptions.SectionName}:Provider"]
+  is { Length: > 0 } configuredProvider ? configuredProvider : SecretProviderOptions.ConfigurationProvider;
+try
+{
+  // Reading Value runs options validation, so unknown names and blank options fail here.
+  _ = app.Services.GetRequiredService<IOptions<SecretProviderOptions>>().Value;
+  await app.Services.GetRequiredService<ISecretKeyProvider>().GetKeyAsync();
+}
+catch
+{
+  SpmsMetrics.RecordSecretProviderFailure(secretProviderName);
+  throw;
+}
 
 app.UseForwardedHeaders();
 

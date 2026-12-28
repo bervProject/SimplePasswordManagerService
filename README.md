@@ -10,14 +10,22 @@ Simple Password Manager Service
 
 .NET
 
-## Storage Provider
+## Storage and encryption key
+Credentials are stored in MongoDB. The key that encrypts them comes from a secret key provider: Configuration (default), Azure Key Vault, AWS Secrets Manager, or HashiCorp Vault.
 
-1. MongoDB
+See [docs/secret-providers.md](docs/secret-providers.md) for how to select and configure a provider.
 
-### Planned
+## Documentation
 
-1. Azure Key Vault
-2. AWS Secrets Manager
+| Document | Contents |
+|---|---|
+| [docs/configuration.md](docs/configuration.md) | Configuration keys and environment variables. |
+| [docs/architecture.md](docs/architecture.md) | How the application is structured. |
+| [docs/monitoring.md](docs/monitoring.md) | Logging, metrics, and monitoring integrations. |
+| [docs/secret-providers.md](docs/secret-providers.md) | Encryption key providers: Configuration, Azure Key Vault, AWS Secrets Manager, HashiCorp Vault. |
+| [docs/deployment.md](docs/deployment.md) | Deploying the service. |
+
+Health endpoints are described in [Health checks](#health-checks) below.
 
 ## Health checks
 
